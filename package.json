@@ -43,7 +43,7 @@
     "eslint-plugin-jsx-a11y": "^6.9.0",
     "eslint-plugin-react": "^7.34.3",
     "lodash": "^4.17.21",
-    "mocha": "^11.7.5",
+    "mocha": "^12.0.3",
     "nock": "github:nock/nock#beta",
     "nyc": "^18.0.0",
     "querystring-es3": "^0.2.1",
